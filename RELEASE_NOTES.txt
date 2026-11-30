@@ -1,3 +1,10 @@
-Docs: arrastrar para conectar hecho
-Topología: dibujar un cable arrastrando el asa de un equipo hasta otro en «Editar mapa»
-Docs: orden dentro de la banda publicado en 0.27
+Docs: pendientes de las alertas por plantilla
+Plantillas: accesibilidad del editor de avisos, foco, objetivos táctiles y umbrales sin restos de coma flotante
+Alertas: el paso a crítica exige el umbral seguido, no se pierde la «resuelta» y cambiar la comparación anula umbrales de plantilla
+Docs: alertas por plantilla y paso a crítica
+Plantillas: selector desplegable y cuándo avisa cada métrica, editable en la fila
+Alertas: umbral «pasa a crítica» en las reglas y cliente de la API por plantilla
+Alertas: API de excepciones por plantilla y umbral crítico en las reglas
+Alertas: el motor aplica la plantilla de cada equipo y sube de aviso a crítica
+Alertas: migración 0022 con umbral crítico y excepciones por plantilla
+Docs: arrastrar para conectar publicado en 0.28
