@@ -1,10 +1,6 @@
-Docs: pendientes de las alertas por plantilla
-Plantillas: accesibilidad del editor de avisos, foco, objetivos táctiles y umbrales sin restos de coma flotante
-Alertas: el paso a crítica exige el umbral seguido, no se pierde la «resuelta» y cambiar la comparación anula umbrales de plantilla
-Docs: alertas por plantilla y paso a crítica
-Plantillas: selector desplegable y cuándo avisa cada métrica, editable en la fila
-Alertas: umbral «pasa a crítica» en las reglas y cliente de la API por plantilla
-Alertas: API de excepciones por plantilla y umbral crítico en las reglas
-Alertas: el motor aplica la plantilla de cada equipo y sube de aviso a crítica
-Alertas: migración 0022 con umbral crítico y excepciones por plantilla
-Docs: arrastrar para conectar publicado en 0.28
+Alertas: el paso a crítica tras un silencio largo no sale como recordatorio, los re-avisos que no salen se dan por perdidos y Qué avisa cuenta solo lo que vigila el motor
+Qué avisa: el editor de una regla se titula «Valores generales»
+Docs: Qué avisa, recordatorio y paso a crítica con el equipo silenciado
+Alertas › Qué avisa: cada regla con sus valores en cada plantilla, enlace para ajustarla en la plantilla y recordatorio en Avisos
+Alertas: GET /alerts/rules/templates con cada regla en cada plantilla en uso
+Alertas: el paso a crítica con el equipo silenciado se avisa al quitar el silencio, y recordatorio de las alertas sin reconocer cada N horas
