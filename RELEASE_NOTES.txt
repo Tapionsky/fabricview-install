@@ -1,28 +1,20 @@
-Alertas: restablecer la plantilla ajusta al momento la gravedad de las alertas abiertas de un solo nivel, y el motivo «rule» se lee «No se envía por correo ni Telegram»
-Docs de alertas: «No se envía» y «Activa en esta plantilla», la gravedad de las métricas de sí/no o de nivel cambia al momento, la gravedad mínima corta los avisos pendientes y el registro anota la gravedad quitada de las plantillas
-Plantillas y Qué avisa: «aviso» queda para la gravedad («No se envía», «Activa en esta plantilla», «Salta como…»), la gravedad de las numéricas se explica con los umbrales, interruptores alineados en móvil y el editor no se sale a 375 px
-Motor de alertas: en las métricas de sí/no o de nivel la gravedad de la plantilla cambia al momento sin contar como paso a crítica, el aviso pendiente que baja de la gravedad mínima ya no sale y quitar la gravedad de las plantillas queda en el registro
-Docs de alertas: gravedad y aviso por correo y Telegram por plantilla, cómo encaja la gravedad con los umbrales, 0024 ampliada y pendientes resueltos
-Plantillas y Qué avisa: gravedad y «Avisar por correo y Telegram» en el editor de la alerta, «Sin aviso» por plantilla y «Distinta de fábrica» solo por la condición (comparación, estados o tipos)
-API de alertas por plantilla: gravedad y aviso en GET/PUT/DELETE, cuentan como cambio, se copian al duplicar y la gravedad nueva se ve al momento en las alertas abiertas
-Alertas por plantilla: gravedad y aviso por correo y Telegram en la excepción (0024 ampliada) y el motor los usa al saltar y al avisar
-Alertas propias: el cambio que la deja sin avisar en alguna de sus plantillas se rechaza nombrándola, y «Volver a la definición» sigue a la regla si está activada en general
-Docs de alertas: sync de las predefinidas al arrancar, alertas propias por conector y no por sede, «Volver a la definición», plantillas nuevas tras la 0024 y pendientes
-Qué avisa: «Distinta de fábrica» explicada a la vista, las propias solo con las plantillas donde avisan y receta para otra gravedad o sin aviso
-Plantillas: el editor se reabre tras «Editar definición», «Volver a la definición» en las propias, etiqueta «Propia» en las métricas, foco y aviso al eliminar, nombre propuesto en StrictMode y textos coherentes
-Alertas propias: activarlas en su plantilla no es un cambio, no se pueden dejar sin vigilar nada de sus plantillas y «Ya hay una alerta con ese nombre»
-Al arrancar, las predefinidas toman los valores de fábrica de la versión en activación, duración y umbrales
-Migración 0024: los valores de fábrica de las predefinidas van copiados en la migración y no se leen de BUILTINS
-Docs de alertas: predefinidas con valores de fábrica, Qué avisa solo de consulta, alertas propias dentro de la plantilla y migración 0024
-Plantillas: «Nueva alerta propia» y, en el editor de una propia, «Editar regla» y «Eliminar» con confirmación
-Qué avisa: solo de consulta para todos, con los valores de fábrica de cada predefinida
-Alertas: el formulario de reglas propias pasa a un componente compartido y se limita a lo que da la plantilla
-Alertas: las predefinidas ya no se cambian ni se restablecen en general y las alertas propias se crean dentro de una plantilla
-Alertas: migración 0024, las predefinidas vuelven a los valores de fábrica y lo cambiado en general pasa a cada plantilla
-Ajustes: sangría del bloque de Plantillas
-Plantillas: espera a la sesión, resalta la alerta pedida para el lector, estado e intervalos como texto en solo lectura, «Restablecer» y leyenda del punto
-Plantillas: la gravedad no se lee dos veces, «Sin dato» sin dar órdenes y el comentario remite a Qué avisa
-Qué avisa: textos para el lector (sin remitir a Avisos), sin «durante al momento», estado vacío de Todas, explicaciones visibles y segmentos de 44 px en móvil
-Arranque: las reglas predefinidas se crean en una transacción corta propia, sin sumar el bloqueo de alertas al del catálogo
-Alertas: el GET de cobertura por plantilla ya no hace commit y el test comprueba que las consultas del lector no escriben ni toman el bloqueo
-Alertas: las reglas predefinidas se crean al arrancar, no al consultarlas (un GET de solo lectura ya no escribe)
+Migración 0025: se respetan las excepciones «solo crítica al 90 %» de las plantillas
+Docs: volumen, datastore y repositorio casi llenos son alertas críticas
+Almacenamiento: volúmenes, datastores y repositorios en rojo desde el 90 %, como su alerta
+Resumen: KPI de almacenamiento en rojo desde el 90 %, como su alerta
+Alertas: volumen del NAS, datastore y repositorio casi llenos, críticas al 90 %
+Dispositivos: incidencias del NAS en rojo, como su alerta y el KPI
+Pantalla completa: sin «·» suelto a 375 px en la nota de canales
+Histórico: sin «no había canal» repetido mientras falte canal
+Alertas: alerts_unsent lee los canales una vez y aguanta fechas dañadas
+Fichas: una sola escala de uso y ocupación en todas las pantallas
+Dispositivos: el color de la lista dice lo mismo que el texto
+Resumen: los widgets ya no pintan estado con colores que no cuadran
+Pantalla completa: la cabecera dice si las alertas no salen por correo ni Telegram
+Alertas: fuera la etiqueta «Sin canales de aviso» repetida en cada alerta activa
+Avisos: el aviso del formulario usa el mismo motivo que el envío
+Alertas: el aviso de canales también en Activas, Histórico y Qué avisa
+Resumen: aviso persistente cuando las alertas no salen de Vyntralo
+Resumen: el chip de cada KPI dice su estado con icono, palabra y color
+Resumen: el estado de los KPI ya no contradice su texto
+Alertas: /summary/nav dice por qué las alertas no salen de Vyntralo (alerts_unsent)
