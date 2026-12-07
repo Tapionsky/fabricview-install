@@ -1,20 +1,36 @@
-Migración 0025: se respetan las excepciones «solo crítica al 90 %» de las plantillas
-Docs: volumen, datastore y repositorio casi llenos son alertas críticas
-Almacenamiento: volúmenes, datastores y repositorios en rojo desde el 90 %, como su alerta
-Resumen: KPI de almacenamiento en rojo desde el 90 %, como su alerta
-Alertas: volumen del NAS, datastore y repositorio casi llenos, críticas al 90 %
-Dispositivos: incidencias del NAS en rojo, como su alerta y el KPI
-Pantalla completa: sin «·» suelto a 375 px en la nota de canales
-Histórico: sin «no había canal» repetido mientras falte canal
-Alertas: alerts_unsent lee los canales una vez y aguanta fechas dañadas
-Fichas: una sola escala de uso y ocupación en todas las pantallas
-Dispositivos: el color de la lista dice lo mismo que el texto
-Resumen: los widgets ya no pintan estado con colores que no cuadran
-Pantalla completa: la cabecera dice si las alertas no salen por correo ni Telegram
-Alertas: fuera la etiqueta «Sin canales de aviso» repetida en cada alerta activa
-Avisos: el aviso del formulario usa el mismo motivo que el envío
-Alertas: el aviso de canales también en Activas, Histórico y Qué avisa
-Resumen: aviso persistente cuando las alertas no salen de Vyntralo
-Resumen: el chip de cada KPI dice su estado con icono, palabra y color
-Resumen: el estado de los KPI ya no contradice su texto
-Alertas: /summary/nav dice por qué las alertas no salen de Vyntralo (alerts_unsent)
+Agente: solo se acepta un token con el formato de Vyntralo al guardarlo desde el instalador
+Agente: el final del asistente recuerda aprobar el alta y las pruebas comprueban que el token llega a agent.conf
+Agente: el token lo guarda el propio agente con una acción oculta del MSI, así no queda en el registro de msiexec
+Agente: el asistente valida la dirección y el token, el registro de msiexec nunca guarda el token y la CI instala con el asistente de principio a fin
+Agente: el subtítulo de la pantalla de conexión cabe entero
+CI: las capturas buscan la ventana del instalador por su proceso
+Agente: en el asistente el cursor empieza en la dirección y el orden de tabulación es el habitual
+CI: capturas del asistente del MSI en Windows
+Agente: la prueba del MSI busca el icono donde lo guarda Windows Installer
+Agente: instalador con la marca (asistente con pantallas, icono, propiedades del .exe y enlace de ayuda)
+Agente: el reinicio automático del servicio se configura con la extensión Util de WiX
+Agente: el MSI no configura el arranque diferido (fallaba con el error 1939)
+Agente: la prueba del MSI muestra la causa si la instalación falla
+Agentes: un agente vinculado a mano también suelta la VM cuando otro del mismo equipo lo sustituye
+Agentes: un alta pendiente no desvincula a un aprobado y, al reinstalar el sistema, el agente callado cede su VM al nuevo
+Ficha: el filtro de servicios y procesos cabe en una línea a 375 px
+Agente: el MSI rehace agent.conf al instalar y la interfaz avisa de no registrar msiexec en detalle
+Agentes: identidad fija desde el alta, reutilización solo tras un día callado, límite a credenciales falsas y el aviso de clon se conserva
+Agentes: arreglos de la revisión de UI y UX (vincular, copiar sin portapapeles, confirmaciones, accesibilidad y textos)
+Docs: decisiones aprobadas del agente y lo que hace la fase 1
+Ficha: servicios, procesos, discos y rendimiento de Windows desde el agente
+Plantillas: qué servicios y procesos vigila el agente
+Conectores: sección Agentes de Windows con instalación, aprobación, vínculo con su VM y tokens
+Agentes: estado de cada token, CPU y memoria de Windows en la lista, auditoría en Conectores y textos de servicios en alertas
+Agente: los .go siempre con LF para que gofmt pase en Windows
+Agentes: el MSI va dentro de la imagen y se descarga desde Vyntralo
+Agente: instalador MSI (WiX v5) con cuenta virtual y prueba de instalación en Windows en CI
+Agente de Windows en Go: alta con huella del certificado, informes, renovación y recogida
+Agentes: qué vigila cada plantilla (paquetes, servicios y procesos) en la API de plantillas
+Agentes: conector de demostración al arrancar y pruebas de integración
+Agentes: nombres propios para servicios, procesos y discos en la VM; avisos con el nombre visible
+Agentes: API de alta e informes y administración
+Agentes: reglas de servicios y procesos; con agente al día mandan sus métricas
+Agentes: conector, vínculo con la VM de vCenter y demostración
+Agentes: tablas, migración 0026 y métricas del catálogo
+vCenter: UUID de BIOS y MAC de cada VM (para vincular el agente)
