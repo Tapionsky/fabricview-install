@@ -1,6 +1,34 @@
-modo claro: el punto del menú contraído vuelve a rojo/ámbar del lateral
-modo claro: ajustes de la revisión UI/UX
-modo claro: el lateral vuelve a fijar su color de texto; crítico en rojo
-modo claro: avatar, series de datos y colores fijos pasan a tokens
-modo claro: menú lateral índigo oscuro, también en el cajón móvil
-modo claro: tokens de la paleta Lavanda
+Árbitro: prueba del collector con perfil, huella unificada y sin reformatear summary.py
+Añadir (móvil): descripción del tipo a tres líneas y «Crear token» con 44 px de alto
+Añadir: sin tipos activados no se muestran el buscador ni el pie repetido; plantilla por defecto más corta
+Añadir › Servidor Windows: descripción corta sin repetir el recuadro; el enlace del aviso HTTPS ya no repite el texto
+Perfiles: el motivo por el que no se puede borrar uno en uso se ve también en escritorio
+Integraciones: las píldoras de «Añadidos a mano» no parten el tipo en dos líneas en el móvil
+Ficha: un equipo en pausa (por él o por su integración) lo dice en lugar de «Estado desconocido»
+Añadir: la plantilla por defecto muestra su nombre primero y el error del nombre de perfil lleva el foco al campo
+Integraciones: «Añadidos a mano» usa device_id del conector y une «· pendiente» al tipo; plantilla por defecto con el nombre delante para que no se corte
+Dispositivos (móvil): la insignia Plataforma pasa a la línea del origen y ya no recorta el nombre
+Perfiles: nombre duplicado junto al campo, claves obligatorias al guardar como perfil al editar, auditoría credential_profile.test y origen sin nombre de perfil para lectores
+Añadir: descripciones del selector a dos líneas y sin doble anillo de foco en el buscador
+Pruebas: formato
+Seguridad: «Guardar como perfil» exige escribir los secretos, la prueba con perfil queda registrada, nombre único y oculto a lectores
+API: los conectores «item» indican su equipo (device_id) para enlazar a la ficha
+Pruebas: perfiles de credenciales, integraciones, origen de los equipos, permisos y migración 0030
+Agentes: el aviso sin VM manda a añadir vCenter en Dispositivos
+Estados vacíos: mandan a «Dispositivos › Añadir» en lugar de a Conectores
+Ajustes: «Conectores» pasa a ser «Integraciones»
+Ficha del equipo: pestaña «Conexión» para lo añadido a mano
+API: integraciones, perfiles de credenciales, avisos de duplicado y origen de cada equipo
+Collector y consultas: integración desactivada, plantilla heredada y credenciales del perfil
+Migración 0030: integraciones y perfiles de credenciales
+Conectores: alcance (equipo suelto o plataforma) y categoría
+Dispositivos: botón «Añadir», Equipos/Servicios, pendientes de aparecer y origen
+Dispositivos: diálogo «Añadir» en dos pasos
+Registro de actividad: perfiles de credenciales e integraciones
+Alta de equipos: tipos de la API y formulario de conector con perfiles de credenciales
+El enlace antiguo ?tab=licencia de Sistema también lleva al Resumen
+Los enlaces antiguos a la licencia llevan al Resumen (también a quien solo lee)
+Correcciones del árbitro: equipos antes fuera de la licencia, textos y limpieza
+Documentación, instalador y Makefile sin licencias
+Interfaz sin licencias: fuera la pestaña, el aviso y la etiqueta «Sin licencia»
+Backend sin licencias: todos los equipos se vigilan siempre

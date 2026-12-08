@@ -45,11 +45,9 @@ sudo -u fabricview docker compose exec api fabricview reset-password admin@fabri
 sudo -u fabricview docker compose exec api fabricview reset-2fa admin@fabricview.local
 ```
 
-## Plan gratuito y licencia
+## Gratuito
 
-Vyntralo es gratuito hasta **10 equipos** (cada FortiGate, FortiSwitch y FortiAP cuenta como uno).
-Para monitorizar más, en **Sistema › Licencia** copia el identificador de tu instalación, envíalo a tu
-proveedor y pega el código de licencia que te dé.
+Vyntralo es gratuito y sin límite de equipos: no necesita licencia ni código de activación.
 
 ## Actualizar
 
