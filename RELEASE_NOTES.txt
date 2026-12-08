@@ -1,39 +1,6 @@
-Agentes: un hold_s desmesurado no rompe la espera
-Pruebas: separación entre esperas, tope del agente y carrera con un informe en curso
-Agente de Windows: dice a Vyntralo cuánto puede durar su espera
-API: al parar, las esperas de los agentes terminan en el acto
-Actualizar ahora: la petición al agente queda siempre tras un informe en curso
-Agentes: espera con tope del agente, separación mínima, sin clones y solo si le llega
-Pruebas: informe adelantado del agente
-Ficha: Actualizar ahora espera también el informe del agente
-Agente de Windows: espera entre informes y adelanta el siguiente si se pide
-Actualizar ahora: pide al agente que espera adelantar su informe
-Agentes: espera entre informes que puede adelantar el siguiente (migración 0028)
-Actualizar ahora: un sondeo normal reciente no evita la petición (no relee todo)
-Actualizar ahora: dice qué fuente no se ha podido consultar y de cuándo son sus datos
-Pruebas: sondeo en curso, espera tras fallos, peticiones que no se pueden atender y planificador sin cambios
-Actualizar ahora: hora del servidor y sin repetir si se acaba de consultar
-Collector: la petición atendida queda en la base de datos; sin solapes falsos y credenciales rechazadas descartadas antes
-Actualizar ahora: estado por equipo, foco en el botón, textos claros y aviso junto a la cabecera
-Gráficas: se vuelven a pedir al actualizar sin desmontarse
-Pruebas: nueva petición tras el intervalo, credenciales rechazadas, avisos y licencia
-Actualizar ahora: avisos no son fallos, 30 s entre peticiones y nada para equipos fuera de licencia
-Collector: cada petición se atiende una vez, cuenta desde el inicio del sondeo y se borra si no se puede atender
-Ficha: botón «Actualizar ahora» y de cuándo son los datos de cada fuente
-Pruebas: actualizar ahora sondea vCenter y el conector de agentes de la VM
-Equipos: «Actualizar ahora» y de cuándo es cada dato
-Collector: atiende el sondeo pedido en su siguiente vuelta, con todas las métricas
-Conectores: se puede pedir un sondeo inmediato (migración 0027)
-Ficha de VM: un solo criterio de agente al día y rótulo neutro
-Pruebas: servidor solo con agente, dato viejo, conector desactivado y ranking con agente callado
-Agentes: con el conector desactivado no cuentan como al día
-Plantillas: al desactivar una métrica del agente se borra también de sus VM
-Equipos: un dato del agente que ya no se recoge no manda
-Almacenamiento: con agente al día las particiones van en neutro; comparar con vCenter sin recargar
-Ficha de VM: la fuente la decide lo que manda el servidor; disco más lleno en ámbar como su alerta
-Pruebas: ficha, listado y ranking toman lo del agente al día y vuelven a vCenter si calla
-Resumen: CPU y memoria de las VM del agente si está al día
-Equipos: «agente al día» con la hora de su último informe, como las alertas y la ficha
-Ficha de VM: una sola gráfica de CPU y memoria; vCenter plegado para comparar
-Listados: CPU y memoria de la VM del agente si está al día; si no, de vCenter
-Equipos: lo del agente solo llega si está al día, y el disco de Windows más lleno
+modo claro: el punto del menú contraído vuelve a rojo/ámbar del lateral
+modo claro: ajustes de la revisión UI/UX
+modo claro: el lateral vuelve a fijar su color de texto; crítico en rojo
+modo claro: avatar, series de datos y colores fijos pasan a tokens
+modo claro: menú lateral índigo oscuro, también en el cajón móvil
+modo claro: tokens de la paleta Lavanda
