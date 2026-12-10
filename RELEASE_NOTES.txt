@@ -1,40 +1,16 @@
-Webs (contenido): línea de SQL partida en la prueba (ruff E501)
-Webs (contenido): pruebas de las objeciones del árbitro
-Webs (contenido): el historial llama «Página principal» a la ruta principal configurada
-Alertas: «Posible defacement» salta aunque la web cuente como caída por faltar el texto obligatorio
-Webs (contenido): el mismo cambio no se reabre al rotar una zona variable y, sin vigilancia o sin páginas, no queda estado
-Webs (contenido): bloques en el orden del documento, ids numerados como una sola zona y selectores con la misma validación
-Webs (contenido): pruebas de la revisión de seguridad (ReDoS, HTML hostil, diff grande, aceptar a la vez)
-Webs (contenido): la ruta de la página admite 512 caracteres, como la de la web
-Webs (contenido): comparar en un hilo, no pisar una referencia recién aceptada y opciones sin ReDoS
-Webs (contenido): HTML hostil acotado (etiquetas y zonas con tope, cierres en O(1)) y diff lineal con muchos bloques
-Webs (contenido): qué hacer ante un posible defacement, todas las señales, textos más claros y botones táctiles de 44 px
-Webs (contenido): sin chip repetido en el cambio abierto y referencia «fijándose» mientras aprende
-Webs (contenido): «Aceptó el contenido como referencia» en el registro de actividad y en su filtro
-Webs (contenido): la lista avisa del contenido cambiado o del posible defacement
-Webs (contenido): pestaña «Contenido» con la integridad, los cambios con su diff de texto, las páginas y el historial
-Webs (contenido): estado del contenido en la lista y la ficha, y tipos de la API en el frontend
-Webs (contenido): integración con la BD (aprender, detectar, aceptar, limpiar) y bajada de la 0031
-Webs (contenido): API de referencia, cambios con diff de texto y «Aceptar como nueva referencia» (admin, Auditoría)
-Webs (contenido): pruebas de normalización, aprendizaje, señales y conector
-Webs (contenido): métricas de integridad y reglas «Contenido de la web cambiado» y «Posible defacement»
-Webs (contenido): el conector compara la principal y hasta 10 páginas más, con sus opciones
-Webs (contenido): migración 0031 con web_baseline y web_change, y su persistencia
-Webs (contenido): texto normalizado por zonas, zonas variables y señales de defacement
-Webs: retoques del árbitro (umbrales compartidos en «Probar», comentario y servidor conocido si la web cae)
-Webs: en la demo, el primer byte llega antes que la página entera
-Webs: URL más ancha en la ficha, búsqueda por URL, razones HTTP en español y accesibilidad
-Webs: «Probar» en rojo si falta el texto obligatorio, certificado no válido y código con su razón
-Webs: la URL de la lista sin la consulta y la ficha usa la URL validada por la API
-Webs: resultado de «Probar» (código, tiempo, certificado, texto) y puerto según el protocolo
-Webs: la lista de Dispositivos muestra URL, respuesta y días del certificado
-Webs: ficha con Disponibilidad, Certificado TLS y tiempo de respuesta
-Webs (frontend): tipos de la API y utilidades comunes (umbrales, textos)
-Webs (API): URL, métricas e indicadores de la web y disponibilidad de 24 h, 7 y 30 días
-Webs: pruebas de TLS 1.2 con intercambio RSA, cambio de puerto y 6to4/NAT64
-Seguridad: juzgar como IPv4 las direcciones 6to4 y NAT64
-Webs: la huella del certificado se sigue por nombre y puerto
-Webs: validar el certificado con los cifrados por defecto de OpenSSL (TLS 1.2 antiguo) y firma débil como «no válido»
-Webs: grupo «Sitios web» en el selector de métricas de las reglas
-Webs: el cambio de certificado se sigue por nombre y tolera varios servidores
-Webs: una CA privada sin AIA es «no válido», no «cadena incompleta»
+bd: las alertas nombran la base, el job o la réplica por su nombre
+bd: aviso de la huella de SQL Server sin certificado propio
+bd: la prueba de integración cuenta el SQL Server de demostración
+bd: grupo «Bases de datos» y sub-objetos en el editor de alertas
+bd: arreglos de la revisión de UI/UX en la ficha y el alta
+bd: alertas por defecto de bases de datos en su plantilla
+bd: ficha con Resumen, Bases de datos, Jobs, Replicación y Conexión
+bd: una sola tarjeta «Base de datos» con selector de motor al añadir
+bd: script de permisos, «Sin cifrar» y resultado de la prueba en el formulario
+bd: tipos, umbrales y scripts de permisos en el frontend
+bd: métricas de la lista, crecimiento y disponibilidad en la API
+bd: la caída no borra el producto ni la versión; lectura lenta con plazo propio
+bd: arreglos de la revisión de seguridad del sondeo
+bd: SQL Server de demostración y pruebas del sondeo
+bd: conectores de SQL Server, MySQL/MariaDB y PostgreSQL
+bd: TLS dentro del protocolo de cada motor y python-tds con ssl
