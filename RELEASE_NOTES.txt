@@ -1,16 +1,5 @@
-bd: las alertas nombran la base, el job o la réplica por su nombre
-bd: aviso de la huella de SQL Server sin certificado propio
-bd: la prueba de integración cuenta el SQL Server de demostración
-bd: grupo «Bases de datos» y sub-objetos en el editor de alertas
-bd: arreglos de la revisión de UI/UX en la ficha y el alta
-bd: alertas por defecto de bases de datos en su plantilla
-bd: ficha con Resumen, Bases de datos, Jobs, Replicación y Conexión
-bd: una sola tarjeta «Base de datos» con selector de motor al añadir
-bd: script de permisos, «Sin cifrar» y resultado de la prueba en el formulario
-bd: tipos, umbrales y scripts de permisos en el frontend
-bd: métricas de la lista, crecimiento y disponibilidad en la API
-bd: la caída no borra el producto ni la versión; lectura lenta con plazo propio
-bd: arreglos de la revisión de seguridad del sondeo
-bd: SQL Server de demostración y pruebas del sondeo
-bd: conectores de SQL Server, MySQL/MariaDB y PostgreSQL
-bd: TLS dentro del protocolo de cada motor y python-tds con ssl
+Diagnóstico óptico: un switch desconectado espera aunque antes informara
+Diagnóstico óptico: no pausar un switch cuyas ópticas sí informan
+Diagnóstico óptico: pausa por switch y turno para los puertos sanos
+Diagnóstico óptico: caché, rotación y tiempo propio; casos de QSFP y umbrales
+FortiSwitch: pedir el diagnóstico óptico de los transceptores con tx-rx
