@@ -1,5 +1,3 @@
-Diagnóstico óptico: un switch desconectado espera aunque antes informara
-Diagnóstico óptico: no pausar un switch cuyas ópticas sí informan
-Diagnóstico óptico: pausa por switch y turno para los puertos sanos
-Diagnóstico óptico: caché, rotación y tiempo propio; casos de QSFP y umbrales
-FortiSwitch: pedir el diagnóstico óptico de los transceptores con tx-rx
+Diagnóstico óptico: pruebas del formato status/limits
+Diagnóstico óptico: un DAC vacío no gasta el registro de forma desconocida
+Diagnóstico óptico: leer el formato status/limits de FortiOS 7.6 y validar umbrales
