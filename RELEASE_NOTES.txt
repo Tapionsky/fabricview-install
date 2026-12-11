@@ -1,3 +1,5 @@
-Diagnóstico óptico: pruebas del formato status/limits
-Diagnóstico óptico: un DAC vacío no gasta el registro de forma desconocida
-Diagnóstico óptico: leer el formato status/limits de FortiOS 7.6 y validar umbrales
+Topología: salvaguardas antes de retirar equipos
+Topología: nodos «sin verse», quitarlos desde el mapa y plazos en Sistema › Topología
+Topología: plazos configurables y retirada de equipos y vecinos que dejan de verse
+Actualizador: apunta el remoto de las instalaciones existentes a vyntralo-install
+Repositorios: nombres vyntralo y vyntralo-install en workflow, instalador y documentación

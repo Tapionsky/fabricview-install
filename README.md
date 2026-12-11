@@ -5,7 +5,7 @@ necesario para instalar y actualizar Vyntralo** en un servidor propio; la aplica
 como imágenes Docker ya compiladas.
 
 > **Antes se llamaba FabricView.** Los nombres técnicos no cambian para no romper las instalaciones:
-> este repositorio (`fabricview-install`), la carpeta `/opt/fabricview`, el usuario de sistema
+> la carpeta `/opt/fabricview`, el usuario de sistema
 > `fabricview` y las imágenes Docker siguen igual.
 
 ## Instalar (un solo comando)
@@ -14,7 +14,7 @@ En un **Ubuntu Server 26.04 o 24.04** recién instalado (máquina virtual o fís
 20 GB de disco), con acceso a Internet:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Tapionsky/fabricview-install/main/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/Tapionsky/vyntralo-install/main/install.sh | sudo bash
 ```
 
 Al terminar muestra la dirección web, el usuario y la contraseña del administrador. Tarda unos

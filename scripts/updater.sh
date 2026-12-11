@@ -54,6 +54,17 @@ print(json.dumps(out))
 PY
 }
 
+# El repositorio público se llamaba fabricview-install: GitHub redirige el nombre antiguo, pero el
+# remoto se apunta al nuevo por si la redirección dejara de existir.
+migrate_origin() {
+  local url
+  url=$(git remote get-url origin 2>/dev/null || true)
+  case "$url" in
+    https://github.com/Tapionsky/fabricview-install|https://github.com/Tapionsky/fabricview-install.git)
+      git remote set-url origin https://github.com/Tapionsky/vyntralo-install.git || true ;;
+  esac
+}
+
 latest_tag() {
   git tag -l 'v*' --sort=-v:refname | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' | head -n1 || true
 }
@@ -70,6 +81,7 @@ cmd_check() {
   local current latest ready=false error="" registry
   current=$(envval FABRIC_VERSION)
   if [[ -d .git ]]; then
+    migrate_origin
     if ! timeout 90 git fetch --tags --force --quiet origin 2>"$CTL/.fetch.err"; then
       error="No se pudo consultar el repositorio: $(head -c 300 "$CTL/.fetch.err" | tr '\n' ' ')"
     fi

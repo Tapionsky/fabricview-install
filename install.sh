@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Instalador de Vyntralo en un Ubuntu Server limpio (26.04 o 24.04), con un solo comando:
 #
-#   curl -fsSL https://raw.githubusercontent.com/Tapionsky/fabricview-install/main/install.sh | sudo bash
+#   curl -fsSL https://raw.githubusercontent.com/Tapionsky/vyntralo-install/main/install.sh | sudo bash
 #
 # Instala Docker, descarga Vyntralo en /opt/fabricview, genera la configuración con secretos
 # aleatorios, activa el botón «Actualizar» de la web y arranca la última versión publicada.
@@ -16,7 +16,7 @@
 #   FV_REGISTRY=…             registro de imágenes alternativo (espejo propio)
 set -euo pipefail
 
-REPO_URL="${FV_REPO_URL:-https://github.com/Tapionsky/fabricview-install.git}"
+REPO_URL="${FV_REPO_URL:-https://github.com/Tapionsky/vyntralo-install.git}"
 DIR="${FV_DIR:-/opt/fabricview}"
 SVC_USER="fabricview"
 
@@ -84,6 +84,11 @@ main() {
   if [[ -d "$DIR/.git" ]]; then
     fresh=0
     chown -R "$SVC_USER:$SVC_USER" "$DIR"
+    # El repositorio público se llamaba fabricview-install: se apunta el remoto al nombre nuevo.
+    case "$(as_svc git -C "$DIR" remote get-url origin 2>/dev/null || true)" in
+      https://github.com/Tapionsky/fabricview-install|https://github.com/Tapionsky/fabricview-install.git)
+        as_svc git -C "$DIR" remote set-url origin "$REPO_URL" || true ;;
+    esac
     as_svc git -C "$DIR" fetch --tags --force --quiet origin || die "No se pudo contactar con ${REPO_URL}"
     ok "Ya existía: se actualizará"
   else

@@ -106,6 +106,17 @@ prev_version=$(grep -E '^FABRIC_VERSION=' .env | cut -d= -f2 || true)
 FABRIC_PORTS_HINT="$(envget FABRIC_HTTP_PORT)/$(envget FABRIC_HTTPS_PORT)"; FABRIC_PORTS_HINT=${FABRIC_PORTS_HINT:-80/443}
 prev_ref=""
 
+# El repositorio público se llamaba fabricview-install: GitHub redirige el nombre antiguo, pero el
+# remoto se apunta al nuevo por si la redirección dejara de existir.
+migrate_origin() {
+  local url
+  url=$(git remote get-url origin 2>/dev/null || true)
+  case "$url" in
+    https://github.com/Tapionsky/fabricview-install|https://github.com/Tapionsky/fabricview-install.git)
+      git remote set-url origin https://github.com/Tapionsky/vyntralo-install.git || true ;;
+  esac
+}
+
 step "Copia de seguridad de la base de datos"
 backup_out=$(scripts/backup.sh) || fail "La copia de seguridad ha fallado; no se actualiza"
 echo "$backup_out"
@@ -119,6 +130,7 @@ if [[ -d .git ]]; then
     fail "Hay cambios locales en ficheros del repositorio: guárdalos o descártalos (git stash) antes de actualizar"
   fi
   prev_ref=$(git rev-parse HEAD)
+  migrate_origin
   git fetch --tags --force --quiet origin || fail "No se pudo descargar del repositorio (¿red o credenciales?)"
   if [[ -z "$VERSION" ]]; then
     VERSION=$(git tag -l 'v*' --sort=-v:refname | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' | head -n1 | sed 's/^v//' || true)
